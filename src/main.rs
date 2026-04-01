@@ -13,10 +13,7 @@ const NORD9: egui::Color32 = egui::Color32::from_rgb(0x81, 0xA1, 0xC1);
 const NORD11: egui::Color32 = egui::Color32::from_rgb(0xBF, 0x61, 0x6A);
 const NORD13: egui::Color32 = egui::Color32::from_rgb(0xEB, 0xCB, 0x8B);
 
-const BRASS_MONO: &[u8] = include_bytes!(concat!(
-    env!("HOME"),
-    "/.local/share/fonts/BrassMonoCode-Regular.ttf"
-));
+const BRASS_MONO: &[u8] = include_bytes!("../fonts/BrassMonoCode-Regular.ttf");
 
 fn main() -> eframe::Result {
     let options = eframe::NativeOptions {
